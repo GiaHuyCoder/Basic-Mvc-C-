@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "Hash": "IGgr3fknVOCR2hM+77k3bo0JL/L/3mSsnStrEf/zPU4=",
+  "Source": "demo",
+  "BasePath": "_content/demo",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "demo\\wwwroot",
+      "Source": "demo",
+      "ContentRoot": "C:\\Users\\student\\Desktop\\LAB305_AP_de2_Student1431887\\demo\\wwwroot\\",
+      "BasePath": "_content/demo",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\student\\Desktop\\LAB305_AP_de2_Student1431887\\demo\\wwwroot\\css\\main.css",
+      "SourceId": "demo",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\student\\Desktop\\LAB305_AP_de2_Student1431887\\demo\\wwwroot\\",
+      "BasePath": "_content/demo",
+      "RelativePath": "css/main.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\main.css"
+    },
+    {
+      "Identity": "C:\\Users\\student\\Desktop\\LAB305_AP_de2_Student1431887\\demo\\wwwroot\\images\\abc.jpg",
+      "SourceId": "demo",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\student\\Desktop\\LAB305_AP_de2_Student1431887\\demo\\wwwroot\\",
+      "BasePath": "_content/demo",
+      "RelativePath": "images/abc.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\abc.jpg"
+    }
+  ]
+}
